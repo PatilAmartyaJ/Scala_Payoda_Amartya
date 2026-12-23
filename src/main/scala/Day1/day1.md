@@ -1,13 +1,13 @@
 <span style="color:cyan; font-weight:bold;">Day 1- 05-11-2025 </span>
 
-There are two ways of declaring variables in the scala
+There are two ways of declaring variables in Scala
  * var => **Mutable Variables**
  * val=> **Immutable Variables**
 
-**📌NOTE📌**:- You can explicitly declare the type of the variable, scala support **type inference** so if
+**📌NOTE📌**:- You can explicitly declare the type of the variable; Scala supports **type inference**, so if
 we don't mention the type scala compiler will automatically detect type of variable.
 
-**📌NOTE📌**:- If we are try to reassign, val variables it will throw error **Reassignment to val**
+**📌NOTE📌**:- If we are trying to reassign val variables, it will throw an error: **Reassignment to val**
 
 <span style="color:cyan; font-weight:bold;">DataTypes in Scala </span>
   
@@ -19,26 +19,26 @@ we don't mention the type scala compiler will automatically detect type of varia
 | 4         | Long         | 64-bit numbers are represented -9223372036854775808 to 9223372036854775807 | 0L |
 | 5         | Float        | 32-bit decimal numbers are represented                                     | 0.0F |
 | 6         | Double       | 64-bit decimal numbers are represented                                     | 0.0D |
-| 7         | Char         | 16 bit unsigned unicode characters are represented.                        | '\u000' |
+| 7         | Char         | 16 bit unsigned Unicode characters are represented.                        | '\u000' |
 | 8         | String       | A sequence of characters                                                   | null |
-| 9         | Boolean      | true or false value of literal are represented                             | False |
-| 10        | Unit         | similar to void datatype in java, corresponds to no value                  | No default value |
+| 9         | Boolean      | true or false value of a literal is represented                             | False |
+| 10        | Unit         | similar to the void data type in Java, corresponds to no value                  | No default value |
 | 11        | Null         | Null or empty reference                                                    | No default value |
 | 12        | Nothing      | Subtype of every type                                                      | No default value |
 | 13        | Any          | Supertype of any type                                                      | No default value |
 | 14        | AnyRef       | Supertype of any reference type.                                           | No default value |
 
-**📌NOTE📌**:- To initialize these variables with default values, you must use **var** for Initialization. Initialization with **val** will throw an error.
-This is probable error, if you are going to use val **Unbound placeholder parameter; incorrect use of _**
+**📌NOTE📌**:- To initialise these variables with default values, you must use **var** for Initialization. Initialisation with **val** will throw an error.
+This is a probable error if you are going to use val: **Unbound placeholder parameter; incorrect use of _**
 
 <span style="color:cyan; font-weight:bold;">Different ways of String declarations</span>
 
  * Putting in ""
- * Scala Supports multiple line Strings you need to put """ String Content """ within triple quotes
+ * Scala supports multiple-line strings; you need to put """ String Content """ within triple quotes
  * You can use string Interpolation
 
 **📌NOTE📌**:- Scala string concatenation is done with **+** and **concat** method str1.concat(str2)  
-**📌NOTE📌**:- If you want your escape characters should be neglect you can write String as raw"String Content"  
+**📌NOTE📌**:- If you want your escape characters to be ignored, you can write a String as raw"String Content"  
 
 <span style="color:cyan; font-weight:bold;">String Interpolation Specifiers </span>
 
@@ -64,7 +64,7 @@ If the number is longer, it just expands — it’s not truncated.
 <span style="color:cyan; font-weight:bold;">Taking Input from User </span>
 
 
-You need to <span style="color:yellow; font-weight:bold;">import scala.io.StdIn.</span> library to take inputs from user.  
+You need to <span style="color:yellow; font-weight:bold;">import scala.io.StdIn.</span> library to take input from the user.  
 
 <span style="color:orange; font-weight:bold;">readLine()</span> => for reading String  
 <span style="color:orange; font-weight:bold;">readInt()</span> => for reading Integer  
